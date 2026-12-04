@@ -1,4 +1,8 @@
 # Airline Fuel Consumption Prediction
+## 🚀 Live Application
+
+Try the deployed application here:
+[Open Airline Fuel Prediction App](https://airline-fuel-consumption-prediction.streamlit.app/)
 
 ## Overview
 
@@ -199,3 +203,4 @@ The app loads `models/final_model.joblib` and provides flight prediction, simple
 - Include weather variables and engine characteristics.
 - Compare performance on external validation data.
 - Add a separate fuel price and cost model.
+
