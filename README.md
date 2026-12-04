@@ -204,3 +204,13 @@ The app loads `models/final_model.joblib` and provides flight prediction, simple
 - Compare performance on external validation data.
 - Add a separate fuel price and cost model.
 
+## 📸 Application Screenshots
+
+### Application Interface
+![Application Interface](screenshots/interface_airline_fuel.png)
+
+### Fuel Prediction Result
+![Prediction Result](screenshots/prediction_airline_fuel.png)
+
+### What if analysis
+![What if analysis](screenshots/whatif_airline_fuel.png)
