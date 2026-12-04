@@ -207,10 +207,10 @@ The app loads `models/final_model.joblib` and provides flight prediction, simple
 ## 📸 Application Screenshots
 
 ### Application Interface
-![Application Interface](screenshots/interface_airline_fuel.png)
+![Application Interface](screenshots/Interface_airline_fuel.png)
 
 ### Fuel Prediction Result
-![Prediction Result](screenshots/prediction_airline_fuel.png)
+![Prediction Result](screenshots/predictin_airline_fuel.png)
 
 ### What if analysis
 ![What if analysis](screenshots/whatif_airline_fuel.png)
